@@ -10,7 +10,7 @@ Ways to contact me, the lead developer on the project:
 
 - DM me on [my reddit](https://www.reddit.com/user/joeblow2322/).
 - Email me at pypp.main@yahoo.com (for business inquiries or questions)
-- Tweet at me or DM me on X.com. To either my [Py++ account](https://x.com/pypp_main) or my [personal account](https://x.com/curtispuetz).
+- Tweet at me or DM me on X.com at the [Py++ account](https://x.com/pypp_main).
 
 
 ## Other Py++ repositories
