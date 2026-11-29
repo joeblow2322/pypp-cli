@@ -18,6 +18,6 @@ def shutil_exceptions_fn():
     # Be careful with this one that you actually don't have permission to
     # delete the folder.
     # try:
-    #     shutil.rmtree(r"C:\Users\puetz\PycharmProjects\bridge-lib-glfw")
+    #     shutil.rmtree(r"C:\Users\user\PycharmProjects\bridge-lib-glfw")
     # except PermissionError as e:
     #     print("caught PermissionError: " + str(e))
